@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo-full.png" alt="NixProtocol" width="400">
+  <img src="logo-full-2026.png" alt="NixProtocol" width="400">
 </p>
 
 <p align="center">
